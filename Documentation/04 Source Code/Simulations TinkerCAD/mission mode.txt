@@ -1,0 +1,132 @@
+#include <Servo.h>
+
+Servo servoL1;
+Servo servoL2;
+Servo servoR3;
+Servo servoR4;
+
+int trigPin1 = A0;
+int echoPin1 = 7;
+
+int trigPin2 = 8;
+int echoPin2 = A1;
+
+int trigPin3 = 10;
+int echoPin3 = 11;
+
+int potpin = 0;
+int val;
+
+int m1a = 2;
+int m2a = 4;
+int m3a = 12;
+int m4b = 13;
+
+void setup()
+{
+  servoL1.attach(3);
+  servoL2.attach(9);
+  servoR3.attach(5);
+  servoR4.attach(6);
+
+  Serial.begin(9600);
+  pinMode(trigPin1, OUTPUT);
+  pinMode(echoPin1, INPUT);
+  pinMode(trigPin2, OUTPUT);
+  pinMode(echoPin2, INPUT);
+  pinMode(trigPin3, OUTPUT);
+  pinMode(echoPin3, INPUT);
+  pinMode(m1a, OUTPUT);
+  pinMode(m2a, OUTPUT);
+  pinMode(m3a, OUTPUT);
+  pinMode(m4b, OUTPUT);
+}
+
+void loop()
+{
+  val = analogRead(potpin);
+  val = map(val, 0, 1023, 0, 180);
+
+  int vll = getDistance(trigPin1, echoPin1);
+  int vll2 = getDistance(trigPin2, echoPin2);
+  int vll3 = getDistance(trigPin3, echoPin3);
+
+  Serial.print(vll);
+  Serial.print("   ");
+  Serial.print(vll2);
+  Serial.print("   ");
+  Serial.println(vll3);
+
+  if (vll < 60 && vll > 25)
+  {
+    gobackleft();
+  }
+  else if (vll2 < 35 && vll2 > 10)
+  {
+    goback();
+  }
+  else if (vll2 < 60 && vll2 > 40)
+  {
+    goforward();
+  }
+  else if (vll3 < 60 && vll3 > 25)
+  {
+    gobackright();
+  }
+  else
+  {
+    stop();
+  }
+}
+
+void stop()
+{
+  Serial.println("stop");
+  digitalWrite(m1a, LOW);
+  digitalWrite(m2a, LOW);
+  digitalWrite(m3a, LOW);
+  digitalWrite(m4b, LOW);
+}
+
+void goback()
+{
+  Serial.println("back");
+  digitalWrite(m1a, HIGH);
+  digitalWrite(m2a, LOW);
+  digitalWrite(m3a, HIGH);
+  digitalWrite(m4b, LOW);
+}
+
+void goforward()
+{
+  Serial.println("forward");
+  digitalWrite(m1a, LOW);
+  digitalWrite(m2a, HIGH);
+  digitalWrite(m3a, LOW);
+  digitalWrite(m4b, HIGH);
+}
+
+void gobackleft()
+{
+  Serial.println("left");
+  servoL1.write(90);
+  servoL2.write(180);
+}
+
+void gobackright()
+{
+  Serial.println("right");
+  servoR3.write(90);
+  servoR4.write(0);
+}
+
+int getDistance(int trigPin, int echoPin)
+{
+  digitalWrite(trigPin, LOW);
+  delayMicroseconds(2);
+  digitalWrite(trigPin, HIGH);
+  delayMicroseconds(10);
+  digitalWrite(trigPin, LOW);
+
+  return pulseIn(echoPin, HIGH) / 58.2; // Speed of sound is approximately 58.2 microseconds per centimeter
+}
