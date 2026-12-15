@@ -27,7 +27,7 @@ const Temperature = () => {
         <div className='temp-section'>
           <img
             alt=""
-            src={require("/Astrobot-Rover/Frontend/src/Assets/Temperature/sun.jpg")}
+            src={require("../../Assets/Temperature/sun.jpg")}
             className='temp-photo' />
           <div className='temp-heading'>
             <h1>Find Real-Time Temperature Data</h1>
@@ -43,7 +43,7 @@ const Temperature = () => {
           <div className='image-container'>
             <img
               alt=""
-              src={require("/Astrobot-Rover/Frontend/src/Assets/Temperature/DHt11.png")}
+              src={require("../../Assets/Temperature/DHt11.png")}
               className='image' />
           </div>
         </div>

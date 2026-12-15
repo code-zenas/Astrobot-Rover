@@ -17,7 +17,7 @@ const LivePage = () => {
         <div className='liveContainer'>
           <img
             alt="Circuit Diagram"
-            src={require("/Astrobot-Rover/Frontend/src/Assets/Live/ESP32-Cam.png")}
+            src={require("../../Assets/Live/ESP32-Cam.png")}
             className='livePhoto'
           />
 

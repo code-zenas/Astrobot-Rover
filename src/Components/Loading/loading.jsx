@@ -6,7 +6,7 @@ const Loading = () => {
         <div className="loading_Container">
             <div className="loading_Welcome">
                 <p>Welcome to the</p>
-                <img alt="Brand" src={require("/Astrobot-Rover/Frontend/src/Assets/Register/brand.png")} />
+                <img alt="Brand" src={require("../../Assets/Register/brand.png")} />
                 <div className="loaderBar"></div>
                  </div>
         </div>

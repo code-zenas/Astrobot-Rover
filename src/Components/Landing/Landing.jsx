@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from "react";
-import "./landing.scss";
+import "./Landing.scss";
 
 import Social from "../Social/social";
 import Testimonial from "../Testimonial/testimonial"
@@ -41,19 +41,19 @@ const Landing = () => {
         <Nav />
             <div className="land_Container">
 
-                <img alt="Logo-Astrobot" src={require("/Astrobot-Rover/Frontend/src/Assets/Register/brand.png")} className="logo" />
+                <img alt="Logo-Astrobot" src={require("../../Assets/Register/brand.png")} className="logo" />
 
                 <div className="land_Img">
                     <img
                         alt=""
-                        src={require("/Astrobot-Rover/Frontend/src/Assets/Landing/space.jpg")}
+                        src={require("../../Assets/Landing/space.jpg")}
                         className="image"
                         loading="lazy"
                     />
 
                     <img
                         alt=""
-                        src={require("/Astrobot-Rover/Frontend/src/Assets/Landing/tress.png")}
+                        src={require("../../Assets/Landing/tress.png")}
                         className="image"
                         loading="lazy"
                         style={{
@@ -63,26 +63,26 @@ const Landing = () => {
 
                     <img
                         alt=""
-                        src={require("/Astrobot-Rover/Frontend/src/Assets/Landing/river.png")}
+                        src={require("../../Assets/Landing/river.png")}
                         className="image"
                         loading="lazy"
                     />
                     <img
                         alt=""
-                        src={require("/Astrobot-Rover/Frontend/src/Assets/Landing/rock-left.png")}
+                        src={require("../../Assets/Landing/rock-left.png")}
                         className="image"
                         loading="lazy"
                     />
 
                     <img
                         alt=""
-                        src={require("/Astrobot-Rover/Frontend/src/Assets/Landing/rock-right.png")}
+                        src={require("../../Assets/Landing/rock-right.png")}
                         className="image"
                         loading="lazy"
                     />
                     <img
                         alt=""
-                        src={require("/Astrobot-Rover/Frontend/src/Assets/Landing/bridge-left.png")}
+                        src={require("../../Assets/Landing/bridge-left.png")}
                         className="image"
                         loading="lazy"
                         style={{
@@ -90,7 +90,7 @@ const Landing = () => {
                         }} />
                     <img
                         alt=""
-                        src={require("/Astrobot-Rover/Frontend/src/Assets/Landing/bridge-right.png")}
+                        src={require("../../Assets/Landing/bridge-right.png")}
                         className="image"
                         loading="lazy"
                         style={{
@@ -99,7 +99,7 @@ const Landing = () => {
 
                     <img
                         alt=""
-                        src={require("/Astrobot-Rover/Frontend/src/Assets/Landing/pigeon.png")}
+                        src={require("../../Assets/Landing/pigeon.png")}
                         className="image"
                         loading="lazy"
                         style={{
@@ -109,7 +109,7 @@ const Landing = () => {
 
                     <img
                         alt=""
-                        src={require("/Astrobot-Rover/Frontend/src/Assets/Landing/pegion2.png")}
+                        src={require("../../Assets/Landing/pegion2.png")}
                         className="image"
                         loading="lazy"
                         style={{

@@ -24,14 +24,14 @@ const NavBar = () => {
         <div className="header">
             <div className="logo-container" onClick={handleLogoClick}>
                 <img
-                    src={require("/Astrobot-Rover/Frontend/src/Assets/Temperature/Logo.png")}
+                    src={require("../../Assets/Temperature/Logo.png")}
                     alt="Logo-Astrobot"
                     className="logo"
                 />
             </div>
             <div className="user-container" onClick={handleUserClick}>
                 <img
-                    src={require("/Astrobot-Rover/Frontend/src/Assets/Temperature/user.png")}
+                    src={require("../../Assets/Temperature/user.png")}
                     alt="User Icon"
                     className="user-icon"
                 />

@@ -27,7 +27,7 @@ const Moist = () => {
                 <div className='temp-section'>
                     <img
                         alt="temp-photo"
-                        src={require("/Astrobot-Rover/Frontend/src/Assets/Moist/Gen.png")}
+                        src={require("../../Assets/Moist/Gen.png")}
                         className='temp-photo' />
                     <div className='temp-heading'>
                         <h1>Find Real-Time Moisture & U.V Radiation</h1>
@@ -43,7 +43,7 @@ const Moist = () => {
                     <div className='image-container'>
                         <img
                             alt="temp-photo"
-                            src={require("/Astrobot-Rover/Frontend/src/Assets/Moist/Moist.png")}
+                            src={require("../../Assets/Moist/Moist.png")}
                             className='image' />
                     </div>
                 </div>
