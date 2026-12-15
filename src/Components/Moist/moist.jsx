@@ -26,7 +26,7 @@ const Moist = () => {
 
                 <div className='temp-section'>
                     <img
-                        alt="temp-photo"
+                        alt="Moisture sensor"
                         src={require("../../Assets/Moist/Gen.png")}
                         className='temp-photo' />
                     <div className='temp-heading'>
@@ -42,7 +42,7 @@ const Moist = () => {
 
                     <div className='image-container'>
                         <img
-                            alt="temp-photo"
+                            alt="Moisture sensor"
                             src={require("../../Assets/Moist/Moist.png")}
                             className='image' />
                     </div>

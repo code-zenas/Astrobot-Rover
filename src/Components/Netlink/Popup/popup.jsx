@@ -91,7 +91,7 @@ const Popup = ({ onClose, fetchPosts }) => {
                     />
                     <div className="photo-previews">
                         {photos.map((photo, index) => (
-                            <img key={index} src={URL.createObjectURL(photo)} alt={`Photo ${index}`} />
+                            <img key={index} src={URL.createObjectURL(photo)} alt={`Upload preview ${index + 1}`} />
                         ))}
                     </div>
                     <button type="submit">Submit</button>

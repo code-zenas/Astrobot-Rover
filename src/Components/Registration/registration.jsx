@@ -34,10 +34,6 @@ const Registration = () => {
     const [email, setEmail] = useState('');
     const [password, setPassword] = useState('');
 
-    const handleEmailChange = (event) => {
-        setEmail(event.target.value); 
-    };
-
     const handleFormSubmit = async (event) => {
         event.preventDefault();
 
@@ -150,7 +146,7 @@ const Registration = () => {
                     </div>
                     <button type="submit">Register</button>
                     <div className="login-link">
-                        Already have an account? <a onClick={handleLoginClick}>Log In</a>
+                        Already have an account? <button type="button" onClick={handleLoginClick}>Log In</button>
                     </div>
                 </form>
             </div>
