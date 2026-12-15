@@ -21,7 +21,7 @@ const Social = () => {
       <ul className="icon_row">
         <li><a href="https://www.facebook.com/geenesh.acharya.5"><FaFacebookF /></a></li>
         <li><a href="https://www.instagram.com/geenesh_/"><FaInstagram /></a></li>
-        <li><a href="https://github.com/Geenesh321"><FaGithub /></a></li>
+        <li><a href="https://github.com/code-zenas"><FaGithub /></a></li>
         <li><a href="https://www.linkedin.com/in/geenesh/"><FaLinkedinIn /></a></li>
       </ul>
 

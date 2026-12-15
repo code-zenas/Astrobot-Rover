@@ -14,7 +14,7 @@ const Footer = () => {
         <ul className="icon_row">
           <li><a href="https://www.facebook.com/geenesh.acharya.5"><FiFacebook /></a></li>
           <li><a href="https://www.instagram.com/geenesh_/"><FaInstagram /></a></li>
-          <li><a href="https://github.com/Geenesh321"><FiGithub  /></a></li>
+          <li><a href="https://github.com/code-zenas"><FiGithub  /></a></li>
           <li><a href="https://www.linkedin.com/in/geenesh/"><FiLinkedin  /></a></li>
         </ul>
 

@@ -16,7 +16,8 @@ function App() {
   return (
     <Router>
       <Routes>
-        <Route path='/' element={<Login />} />
+        <Route path='/' element={<Landing />} />
+        <Route path='/login' element={<Login />} />
         <Route path='/Landing' element={<Landing />} />
         <Route path='/temperature' element={<Temperature />} />
         <Route path="registration" element={<Registration />} />

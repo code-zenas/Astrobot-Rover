@@ -11,7 +11,7 @@ const NavBar = () => {
     };
 
     const handleLogoutClick = () => {
-        navigate('/logout');
+        navigate('/');
     };
 
     const handleLogoClick = () => {
@@ -46,7 +46,7 @@ const NavBar = () => {
                         </p>
 
                         <button className="user-logout" onClick={handleLogoutClick}>
-                            Logout
+                            Home
                         </button>
                     </div>
                 )}
